@@ -104,21 +104,6 @@ python app/app.py
 
 ---
 
-## 🤖 Modèles implémentés
-
-| Type | Objectif | Algorithme |
-|------|----------|-----------|
-| Clustering | Segmentation clients | KMeans |
-| Classification | Prédiction Churn | Random Forest / XGBoost |
-| Régression | Prédiction MonetaryTotal | Random Forest Regressor |
-
----
-
-## 📈 Résultats EDA
-
-- **Churn** : 67% fidèles / 33% partis
-- **Valeurs manquantes** : Age (30%), AvgDaysBetweenPurchases (1.8%)
-- **Valeurs aberrantes** détectées sur SupportTicketsCount et SatisfactionScore
 
 ---
 
